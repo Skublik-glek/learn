@@ -1,6 +1,6 @@
 # chis1: int = 12398
 # chis1 = 12398
-from tkinter.messagebox import YES
+
 
 
 # chis2: float = 12398.0
@@ -64,14 +64,15 @@ from tkinter.messagebox import YES
 #     maxi = c
 # print("ответ", maxi)
 
-# for i in 23, 24, 25, 26:
-#     pass
+for i in 23, 24, 25, 26:
+    pass
 
-# for i in range(0, 10, 1):
-#     pass
+for i in range(0, 10, 1):
+    pass
 
-# for i in range(0, 101, 1):
-#     print(i)
+
+for i in range(0, 101, 1):
+    print(i)
 
 # a = int(input())
 # for i in range(1, a + 1):
@@ -161,27 +162,27 @@ from tkinter.messagebox import YES
 #                 if f == 0:
 #                     print(w, x, y, z)
 
-# [0, 170, 255]
-# onePixel: list = [0, 170, 255]
-# print(onePixel[1]) # 170
-# onePixel[0] = 100 # замена первого элемента на 100
-# print(onePixel) # [100, 170, 255]
+[0, 170, 255]
+onePixel: list = [0, 170, 255]
+print(onePixel[1]) # 170
+onePixel[0] = 100 # замена первого элемента на 100
+print(onePixel) # [100, 170, 255]
 
-# for i in onePixel: # перебор элементов в списке
-#     print(i)
+for i in onePixel: # перебор элементов в списке
+    print(i)
 
-# for i in range(len(onePixel)): # перебор элементов в списке
-#     print(onePixel[i])
+for i in range(len(onePixel)): # перебор элементов в списке
+    print(onePixel[i])
 
-# onePixel.append(0) # добавление нуля в список
-# print(onePixel)
-# onePixel.remove(0) # удаление нуля из списка
-# print(onePixel)
-# onePixel.append(12)
-# print(onePixel)
-# onePixel.pop(3) # удаление 12 из списка по позиции
-# print(onePixel)
-# print(onePixel[1:3]) # [170, 255]
+onePixel.append(0) # добавление нуля в список
+print(onePixel)
+onePixel.remove(0) # удаление нуля из списка
+print(onePixel)
+onePixel.append(12)
+print(onePixel)
+onePixel.pop(3) # удаление 12 из списка по позиции
+print(onePixel)
+print(onePixel[1:3]) # [170, 255]
 
 # a: str = input() # 1 int
 # spis = a.split() # разделение сроки в список
